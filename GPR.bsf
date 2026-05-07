@@ -1,0 +1,134 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 272 240)
+	(text "GPR" (rect 5 0 29 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 208 25 220)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "clk" (rect 0 0 15 14)(font "Arial" (font_size 8)))
+		(text "clk" (rect 21 27 36 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "input_data[12..0]" (rect 0 0 94 14)(font "Arial" (font_size 8)))
+		(text "input_data[12..0]" (rect 21 43 115 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48)(line_width 3))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "address[10..0]" (rect 0 0 82 14)(font "Arial" (font_size 8)))
+		(text "address[10..0]" (rect 21 59 103 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "device[3..0]" (rect 0 0 66 14)(font "Arial" (font_size 8)))
+		(text "device[3..0]" (rect 21 75 87 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
+	)
+	(port
+		(pt 256 32)
+		(output)
+		(text "GPR_REG1[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG1[12..0]" (rect 136 27 235 41)(font "Arial" (font_size 8)))
+		(line (pt 256 32)(pt 240 32)(line_width 3))
+	)
+	(port
+		(pt 256 48)
+		(output)
+		(text "GPR_REG2[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG2[12..0]" (rect 136 43 235 57)(font "Arial" (font_size 8)))
+		(line (pt 256 48)(pt 240 48)(line_width 3))
+	)
+	(port
+		(pt 256 64)
+		(output)
+		(text "GPR_REG3[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG3[12..0]" (rect 136 59 235 73)(font "Arial" (font_size 8)))
+		(line (pt 256 64)(pt 240 64)(line_width 3))
+	)
+	(port
+		(pt 256 80)
+		(output)
+		(text "GPR_REG4[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG4[12..0]" (rect 136 75 235 89)(font "Arial" (font_size 8)))
+		(line (pt 256 80)(pt 240 80)(line_width 3))
+	)
+	(port
+		(pt 256 96)
+		(output)
+		(text "GPR_REG5[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG5[12..0]" (rect 136 91 235 105)(font "Arial" (font_size 8)))
+		(line (pt 256 96)(pt 240 96)(line_width 3))
+	)
+	(port
+		(pt 256 112)
+		(output)
+		(text "GPR_REG6[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG6[12..0]" (rect 136 107 235 121)(font "Arial" (font_size 8)))
+		(line (pt 256 112)(pt 240 112)(line_width 3))
+	)
+	(port
+		(pt 256 128)
+		(output)
+		(text "GPR_REG7[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG7[12..0]" (rect 136 123 235 137)(font "Arial" (font_size 8)))
+		(line (pt 256 128)(pt 240 128)(line_width 3))
+	)
+	(port
+		(pt 256 144)
+		(output)
+		(text "GPR_REG8[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG8[12..0]" (rect 136 139 235 153)(font "Arial" (font_size 8)))
+		(line (pt 256 144)(pt 240 144)(line_width 3))
+	)
+	(port
+		(pt 256 160)
+		(output)
+		(text "GPR_REG9[12..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG9[12..0]" (rect 136 155 235 169)(font "Arial" (font_size 8)))
+		(line (pt 256 160)(pt 240 160)(line_width 3))
+	)
+	(port
+		(pt 256 176)
+		(output)
+		(text "GPR_REG10[12..0]" (rect 0 0 106 14)(font "Arial" (font_size 8)))
+		(text "GPR_REG10[12..0]" (rect 129 171 235 185)(font "Arial" (font_size 8)))
+		(line (pt 256 176)(pt 240 176)(line_width 3))
+	)
+	(port
+		(pt 256 192)
+		(output)
+		(text "data[12..0]" (rect 0 0 60 14)(font "Arial" (font_size 8)))
+		(text "data[12..0]" (rect 175 187 235 201)(font "Arial" (font_size 8)))
+		(line (pt 256 192)(pt 240 192)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 240 208)(line_width 1))
+	)
+)

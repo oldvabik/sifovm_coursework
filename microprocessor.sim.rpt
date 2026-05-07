@@ -1,0 +1,338 @@
+Simulator report for microprocessor
+Thu May 07 03:56:12 2026
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ALTSYNCRAM
+  6. Coverage Summary
+  7. Complete 1/0-Value Coverage
+  8. Missing 1-Value Coverage
+  9. Missing 0-Value Coverage
+ 10. Simulator INI Usage
+ 11. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 58 nodes     ;
+; Simulation Coverage         ;      10.34 % ;
+; Total Number of Transitions ; 238          ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Stratix II   ;
++-----------------------------+--------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                      ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Option                                                                                     ; Setting    ; Default Value ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+; Simulation mode                                                                            ; Functional ; Timing        ;
+; Start time                                                                                 ; 0 ns       ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF       ;               ;
+; Vector input source                                                                        ; rom.vwf    ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On         ; On            ;
+; Check outputs                                                                              ; Off        ; Off           ;
+; Report simulation coverage                                                                 ; On         ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On         ; On            ;
+; Display missing 1-value coverage report                                                    ; On         ; On            ;
+; Display missing 0-value coverage report                                                    ; On         ; On            ;
+; Detect setup and hold time violations                                                      ; Off        ; Off           ;
+; Detect glitches                                                                            ; Off        ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off        ; Off           ;
+; Generate Signal Activity File                                                              ; Off        ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off        ; Off           ;
+; Group bus channels in simulation results                                                   ; Off        ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On         ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off        ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; On         ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto       ; Auto          ;
++--------------------------------------------------------------------------------------------+------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
++----------------------------------------------------------------------------------------------+
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ALTSYNCRAM ;
++----------------------------------------------------------------------------------------------+
+Please refer to fitter text-based report (*.fit.rpt) to view logical memory report content in ASCII.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;      10.34 % ;
+; Total nodes checked                                 ; 58           ;
+; Total output ports checked                          ; 58           ;
+; Total output ports with complete 1/0-value coverage ; 6            ;
+; Total output ports with no 1/0-value coverage       ; 49           ;
+; Total output ports with no 1-value coverage         ; 50           ;
+; Total output ports with no 0-value coverage         ; 51           ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                                                                  ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                      ; Output Port Name                                                                         ; Output Port Type ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------+------------------+
+; |ROM|output_data[1]                                                                            ; |ROM|output_data[1]                                                                      ; pin_out          ;
+; |ROM|clk                                                                                       ; |ROM|clk                                                                                 ; out              ;
+; |ROM|address[1]                                                                                ; |ROM|address[1]                                                                          ; out              ;
+; |ROM|address[0]                                                                                ; |ROM|address[0]                                                                          ; out              ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a1 ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[1] ; portadataout0    ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[1]                                 ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[1]                           ; out              ;
++------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                                                                            ;
++-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                       ; Output Port Name                                                                               ; Output Port Type ;
++-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+------------------+
+; |ROM|output_data[12]                                                                            ; |ROM|output_data[12]                                                                           ; pin_out          ;
+; |ROM|output_data[11]                                                                            ; |ROM|output_data[11]                                                                           ; pin_out          ;
+; |ROM|output_data[10]                                                                            ; |ROM|output_data[10]                                                                           ; pin_out          ;
+; |ROM|output_data[9]                                                                             ; |ROM|output_data[9]                                                                            ; pin_out          ;
+; |ROM|output_data[8]                                                                             ; |ROM|output_data[8]                                                                            ; pin_out          ;
+; |ROM|output_data[7]                                                                             ; |ROM|output_data[7]                                                                            ; pin_out          ;
+; |ROM|output_data[6]                                                                             ; |ROM|output_data[6]                                                                            ; pin_out          ;
+; |ROM|output_data[5]                                                                             ; |ROM|output_data[5]                                                                            ; pin_out          ;
+; |ROM|output_data[4]                                                                             ; |ROM|output_data[4]                                                                            ; pin_out          ;
+; |ROM|output_data[3]                                                                             ; |ROM|output_data[3]                                                                            ; pin_out          ;
+; |ROM|output_data[2]                                                                             ; |ROM|output_data[2]                                                                            ; pin_out          ;
+; |ROM|output_data[0]                                                                             ; |ROM|output_data[0]                                                                            ; pin_out          ;
+; |ROM|device[3]                                                                                  ; |ROM|device[3]                                                                                 ; out              ;
+; |ROM|device[2]                                                                                  ; |ROM|device[2]                                                                                 ; out              ;
+; |ROM|device[1]                                                                                  ; |ROM|device[1]                                                                                 ; out              ;
+; |ROM|device[0]                                                                                  ; |ROM|device[0]                                                                                 ; out              ;
+; |ROM|address[10]                                                                                ; |ROM|address[10]                                                                               ; out              ;
+; |ROM|address[9]                                                                                 ; |ROM|address[9]                                                                                ; out              ;
+; |ROM|address[8]                                                                                 ; |ROM|address[8]                                                                                ; out              ;
+; |ROM|address[7]                                                                                 ; |ROM|address[7]                                                                                ; out              ;
+; |ROM|address[6]                                                                                 ; |ROM|address[6]                                                                                ; out              ;
+; |ROM|address[5]                                                                                 ; |ROM|address[5]                                                                                ; out              ;
+; |ROM|address[4]                                                                                 ; |ROM|address[4]                                                                                ; out              ;
+; |ROM|address[3]                                                                                 ; |ROM|address[3]                                                                                ; out              ;
+; |ROM|address[2]                                                                                 ; |ROM|address[2]                                                                                ; out              ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a0  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[0]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a2  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[2]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a3  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[3]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a4  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[4]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a5  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[5]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a6  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[6]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a7  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[7]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a8  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[8]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a9  ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[9]       ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a10 ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[10]      ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a11 ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[11]      ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a12 ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[12]      ; portadataout0    ;
+; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[1]  ; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[1] ; out0             ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[12]                                 ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[12]                                ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[11]                                 ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[11]                                ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[10]                                 ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[10]                                ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[9]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[9]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[8]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[8]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[7]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[7]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[6]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[6]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[5]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[5]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[4]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[4]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[3]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[3]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[2]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[2]                                 ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[0]                                  ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[0]                                 ; out              ;
++-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                                                                                         ;
++-------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                                             ; Output Port Name                                                                                      ; Output Port Type ;
++-------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------+------------------+
+; |ROM|output_data[12]                                                                                  ; |ROM|output_data[12]                                                                                  ; pin_out          ;
+; |ROM|output_data[11]                                                                                  ; |ROM|output_data[11]                                                                                  ; pin_out          ;
+; |ROM|output_data[10]                                                                                  ; |ROM|output_data[10]                                                                                  ; pin_out          ;
+; |ROM|output_data[9]                                                                                   ; |ROM|output_data[9]                                                                                   ; pin_out          ;
+; |ROM|output_data[8]                                                                                   ; |ROM|output_data[8]                                                                                   ; pin_out          ;
+; |ROM|output_data[7]                                                                                   ; |ROM|output_data[7]                                                                                   ; pin_out          ;
+; |ROM|output_data[6]                                                                                   ; |ROM|output_data[6]                                                                                   ; pin_out          ;
+; |ROM|output_data[5]                                                                                   ; |ROM|output_data[5]                                                                                   ; pin_out          ;
+; |ROM|output_data[4]                                                                                   ; |ROM|output_data[4]                                                                                   ; pin_out          ;
+; |ROM|output_data[3]                                                                                   ; |ROM|output_data[3]                                                                                   ; pin_out          ;
+; |ROM|output_data[2]                                                                                   ; |ROM|output_data[2]                                                                                   ; pin_out          ;
+; |ROM|output_data[0]                                                                                   ; |ROM|output_data[0]                                                                                   ; pin_out          ;
+; |ROM|device[3]                                                                                        ; |ROM|device[3]                                                                                        ; out              ;
+; |ROM|device[2]                                                                                        ; |ROM|device[2]                                                                                        ; out              ;
+; |ROM|device[1]                                                                                        ; |ROM|device[1]                                                                                        ; out              ;
+; |ROM|address[10]                                                                                      ; |ROM|address[10]                                                                                      ; out              ;
+; |ROM|address[9]                                                                                       ; |ROM|address[9]                                                                                       ; out              ;
+; |ROM|address[8]                                                                                       ; |ROM|address[8]                                                                                       ; out              ;
+; |ROM|address[7]                                                                                       ; |ROM|address[7]                                                                                       ; out              ;
+; |ROM|address[6]                                                                                       ; |ROM|address[6]                                                                                       ; out              ;
+; |ROM|address[5]                                                                                       ; |ROM|address[5]                                                                                       ; out              ;
+; |ROM|address[4]                                                                                       ; |ROM|address[4]                                                                                       ; out              ;
+; |ROM|address[3]                                                                                       ; |ROM|address[3]                                                                                       ; out              ;
+; |ROM|address[2]                                                                                       ; |ROM|address[2]                                                                                       ; out              ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a0        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[0]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a2        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[2]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a3        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[3]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a4        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[4]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a5        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[5]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a6        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[6]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a7        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[7]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a8        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[8]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a9        ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[9]              ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a10       ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[10]             ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a11       ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[11]             ; portadataout0    ;
+; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|ram_block1a12       ; |ROM|lpm_rom0:inst|altsyncram:altsyncram_component|altsyncram_qt61:auto_generated|q_a[12]             ; portadataout0    ;
+; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|aneb_result_wire[0] ; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|aneb_result_wire[0] ; out0             ;
+; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[1]        ; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[1]        ; out0             ;
+; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[0]        ; |ROM|lpm_compare3:inst1|lpm_compare:lpm_compare_component|cmpr_i8j:auto_generated|data_wire[0]        ; out0             ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[12]                                       ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[12]                                       ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[11]                                       ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[11]                                       ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[10]                                       ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[10]                                       ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[9]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[9]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[8]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[8]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[7]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[7]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[6]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[6]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[5]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[5]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[4]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[4]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[3]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[3]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[2]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[2]                                        ; out              ;
+; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[0]                                        ; |ROM|lpm_bustri0:inst5|lpm_bustri:lpm_bustri_component|dout[0]                                        ; out              ;
++-------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 222 10/21/2009 SJ Web Edition
+    Info: Processing started: Thu May 07 03:56:12 2026
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off microprocessor -c microprocessor
+Warning: Tcl Script File ../lab6/lpm_dff1.qip not found
+    Info: set_global_assignment -name QIP_FILE ../lab6/lpm_dff1.qip
+Warning: Tcl Script File ../Microcomputer/lpm_bustri7.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_bustri7.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare3.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare3.qip
+Warning: Tcl Script File ../lab6/lpm_bustri3.qip not found
+    Info: set_global_assignment -name QIP_FILE ../lab6/lpm_bustri3.qip
+Warning: Tcl Script File ../lab6/lpm_bustri4.qip not found
+    Info: set_global_assignment -name QIP_FILE ../lab6/lpm_bustri4.qip
+Warning: Tcl Script File ../Microcomputer/lpm_mux3.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_mux3.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare4.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare4.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare5.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare5.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare6.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare6.qip
+Warning: Tcl Script File ../Microcomputer/lpm_decode5.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_decode5.qip
+Warning: Tcl Script File ../Microcomputer/lpm_mux4.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_mux4.qip
+Warning: Tcl Script File ../Microcomputer/lpm_dff100.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_dff100.qip
+Warning: Tcl Script File ../Microcomputer/lpm_dff777.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_dff777.qip
+Warning: Tcl Script File ../Microcomputer/lpm_dff555.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_dff555.qip
+Warning: Tcl Script File ../Microcomputer/lpm_dff23.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_dff23.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare7.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare7.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare88.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare88.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare122.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare122.qip
+Warning: Tcl Script File ../Microcomputer/lpm_or100.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_or100.qip
+Warning: Tcl Script File ../Microcomputer/lpm_add_sub47.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_add_sub47.qip
+Warning: Tcl Script File ../Microcomputer/lpm_decode6.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_decode6.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare8.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare8.qip
+Warning: Tcl Script File ../Microcomputer/lpm_tff0.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_tff0.qip
+Warning: Tcl Script File ../Microcomputer/lpm_decode7.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_decode7.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare9.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare9.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare999.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare999.qip
+Warning: Tcl Script File ../Microcomputer/lpm_compare11178.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_compare11178.qip
+Warning: Tcl Script File ../Microcomputer/lpm_counter557.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_counter557.qip
+Warning: Tcl Script File ../Microcomputer/lpm_mux51.qip not found
+    Info: set_global_assignment -name QIP_FILE ../Microcomputer/lpm_mux51.qip
+Warning: Tcl Script File ../../lpm_constant1.qip not found
+    Info: set_global_assignment -name QIP_FILE ../../lpm_constant1.qip
+Info: Using vector source file "D:/labs_sifovm/sifo_kwork/rom.vwf"
+Info: Overwriting simulation input file with simulation results
+    Info: A backup of rom.vwf called microprocessor.sim_ori.vwf has been created in the db folder
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Simulation coverage is      10.34 %
+Info: Number of transitions in simulation is 238
+Info: Vector file rom.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II Simulator was successful. 0 errors, 30 warnings
+    Info: Peak virtual memory: 152 megabytes
+    Info: Processing ended: Thu May 07 03:56:12 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

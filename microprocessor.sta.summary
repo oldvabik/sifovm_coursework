@@ -1,0 +1,101 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1100mV 100C Model Setup 'clk'
+Slack : -6.540
+TNS   : -1542.788
+
+Type  : Slow 1100mV 100C Model Setup 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : -0.651
+TNS   : -0.881
+
+Type  : Slow 1100mV 100C Model Hold 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : -0.338
+TNS   : -3.202
+
+Type  : Slow 1100mV 100C Model Hold 'clk'
+Slack : 0.411
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Recovery 'clk'
+Slack : -6.659
+TNS   : -81.040
+
+Type  : Slow 1100mV 100C Model Removal 'clk'
+Slack : 1.258
+TNS   : 0.000
+
+Type  : Slow 1100mV 100C Model Minimum Pulse Width 'clk'
+Slack : -1.222
+TNS   : -540.615
+
+Type  : Slow 1100mV 100C Model Minimum Pulse Width 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : 0.333
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Setup 'clk'
+Slack : -6.105
+TNS   : -1427.069
+
+Type  : Slow 1100mV -40C Model Setup 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : -0.596
+TNS   : -0.848
+
+Type  : Slow 1100mV -40C Model Hold 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : -0.226
+TNS   : -2.029
+
+Type  : Slow 1100mV -40C Model Hold 'clk'
+Slack : 0.365
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Recovery 'clk'
+Slack : -6.224
+TNS   : -75.287
+
+Type  : Slow 1100mV -40C Model Removal 'clk'
+Slack : 1.136
+TNS   : 0.000
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'clk'
+Slack : -1.222
+TNS   : -540.779
+
+Type  : Slow 1100mV -40C Model Minimum Pulse Width 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : 0.272
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Setup 'clk'
+Slack : -3.015
+TNS   : -670.993
+
+Type  : Fast 1100mV -40C Model Setup 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : 0.029
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Hold 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : -0.120
+TNS   : -1.098
+
+Type  : Fast 1100mV -40C Model Hold 'clk'
+Slack : 0.169
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Recovery 'clk'
+Slack : -3.285
+TNS   : -38.196
+
+Type  : Fast 1100mV -40C Model Removal 'clk'
+Slack : 0.638
+TNS   : 0.000
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'clk'
+Slack : -0.347
+TNS   : -178.716
+
+Type  : Fast 1100mV -40C Model Minimum Pulse Width 'ALU:inst29|lpm_tff0:inst14|lpm_ff:lpm_ff_component|dffs[0]'
+Slack : 0.433
+TNS   : 0.000
+
+------------------------------------------------------------
